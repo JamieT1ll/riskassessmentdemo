@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { riskPhotos } from "@/data/risk-photos";
+import RiskRegister from "./risk-register";
 
 export default function Home() {
   return (
@@ -30,6 +31,7 @@ export default function Home() {
             </li>
           ))}
         </ol>
+        <RiskRegister />
       </section>
     </main>
   );

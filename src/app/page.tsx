@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { riskPhotos } from "@/data/risk-photos";
 
@@ -5,6 +6,14 @@ export default function Home() {
   return (
     <main className="simple-page">
       <header className="simple-header">
+        <Image
+          className="scout-logo"
+          src="/photos/scoutlogo.png"
+          alt="Scouts fleur-de-lis logo"
+          width={3840}
+          height={2160}
+          priority
+        />
         <span>SCOUTS ACTIVITY SAFETY</span>
       </header>
 

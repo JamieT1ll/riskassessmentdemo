@@ -37,12 +37,22 @@ a {
   padding: 0 20px;
   display: flex;
   align-items: center;
+  gap: 10px;
   border-bottom: 1px solid var(--line);
   background: #fff;
   color: var(--purple);
   font-size: 11px;
   font-weight: 750;
   letter-spacing: 1px;
+}
+
+.scout-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #eee8f5;
+  object-fit: cover;
+  object-position: center;
 }
 
 .options-section,

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { riskPhotos } from "@/data/risk-photos";
+import ElementSelector from "./element-selector";
 
 export function generateStaticParams() {
   return riskPhotos.map(({ id }) => ({ id }));
@@ -42,6 +43,7 @@ export default async function PhotoPage({
           <span aria-hidden="true">←</span> All elements
         </Link>
         <h1 id="photo-title">{photo.title}</h1>
+        <ElementSelector elements={riskPhotos} selectedId={photo.id} />
         <div className="single-photo">
           <Image
             src={photo.imageUrl}
